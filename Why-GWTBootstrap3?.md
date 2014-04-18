@@ -1,10 +1,12 @@
-GwtBootstrap's widgets are designed to mimick the HTML structure of Bootstrap UI
+GWTBoostrap3 brings the entire framework of Bootstrap into your GWT Application. It allows you to create visually stunning web applications with the same syntax as you are used to.
+
+GwtBootstrap3's widgets are designed to mimic the HTML structure of Bootstrap UI
 elements as best as possible while not introducing another layer of abstraction.
 While this might result in a bit more typing it also offers greater flexibility
 and reusability of components. Thus it should be relatively easy to translate
 Bootstrap's [HTML code](http://getbootstrap.com/components/) into UiBinder XML.
 
-For example a button dropdown is implemented in UiBinder XML like:
+For example a button drop-down is implemented in UiBinder XML like:
 
 ```xml
 <b:ButtonGroup>
