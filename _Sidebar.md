@@ -1,10 +1,10 @@
 <b>General</b><br/>
-[[Home]]
-[[Supported Features]]
+[[Home]]<br/>
+[[Supported Features]]<br/>
 
 <b>Setup</b><br/>
-[[Maven]]
-[[Custom Theme]]
+[[Maven]]<br/>
+[[Custom Theme]]<br/>
 [[IE8 Support]]
 
 <b>Documentation</b><br/>
