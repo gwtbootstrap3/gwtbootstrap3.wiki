@@ -1,0 +1,65 @@
+Following Bootstrap features are natively supported by GwtBootstrap3 through
+widgets. Other Bootstrap features **still can be used** with plain HTML and
+JavaScript, see Bootstrap's [documentation](http://getbootstrap.com/).
+
+## CSS
+
+| Feature     | Status              | In Demo    |
+|-------------|---------------------|------------|
+| Grid system | Supported           | Yes        |
+| Typography  | Supported           | Yes        |
+| Code        | Supported           | Yes        |
+| Tables      | Supported           | Yes        |
+| Forms       | Supported           | Yes        |
+| Buttons     | Supported           | Yes        |
+| Images      | Supported           | Yes        |
+| Responsive  | Supported           | Yes        |
+
+## Components
+
+| Feature                             | Status              | In Demo    |
+|-------------------------------------|---------------------|------------|
+| Icons (FontAwesome v4.0.3)          | Supported           | Yes        |
+| Dropdowns                           | Supported           | Yes        |
+| Button groups                       | Supported           | Yes        |
+| Button dropdowns                    | Supported           | Yes        |
+| Input groups                        | Supported           | Yes        |
+| Navs                                | Supported           | Yes        |
+| Navbar                              | Supported           | Yes        |
+| Breadcrumbs                         | Supported           | Yes        |
+| Pagination                          | Supported           | Yes        |
+| Labels                              | Supported           | Yes        |
+| Badges                              | Supported           | Yes        |
+| Jumbotron                           | Supported           | Yes        |
+| Page Header                         | Supported           | Yes        |
+| Thumbnails                          | Supported           | Yes        |
+| Alerts                              | Supported           | Yes        |
+| Progress bars                       | Supported           | Yes        |
+| Media object                        | Not supported       | No         |
+| List group                          | Supported           | Yes        |
+| Panels                              | Supported           | Yes        |
+| Wells                               | Supported           | Yes        |
+
+## JavaScript
+
+| Feature     | Status        | In Demo    |
+|-------------|---------------|------------|
+| Modal       | Supported     | Yes        |
+| Scrollspy   | Supported     | No         |
+| Tooltip     | Supported     | Yes        |
+| Popover     | Supported     | Yes        |
+| Collapse    | Supported     | Yes        |
+| Carousel    | Supported     | Yes        |
+| Affix       | Supported     | No         |
+| Tabs        | Supported     | Yes        |
+
+## Implemented Bootstrap Plugins
+
+| Plugin                                                                    | Status        | In Demo    |
+|---------------------------------------------------------------------------|---------------|------------|
+| [Bootbox](http://bootboxjs.com/)                                          | Supported     | Yes        |
+| [Slider](http://www.eyecon.ro/bootstrap-slider/)                          | Supported     | Yes        |
+| [DateTimePicker](http://www.malot.fr/bootstrap-datetimepicker/index.php)  | Supported     | Yes        |
+| TypeAhead                                                                 | Not Supported | No         |
+| [Summernote's WYSIWYG Editor](http://hackerwins.github.io/summernote)     | Supported     | Yes        |
+| [Bootstrap Select](https://github.com/silviomoreto/bootstrap-select)      | Supported     | Yes        |
