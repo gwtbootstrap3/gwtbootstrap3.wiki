@@ -4,7 +4,7 @@
 [[Why GWTBootstrap3?]]
 
 <b>Setup</b><br/>
-[[Maven]]<br/>
+[[Initial Setup]]<br/>
 [[Custom Theme]]<br/>
 [[IE8 Support]]
 
