@@ -1,6 +1,7 @@
 <b>General</b><br/>
 [[Home]]<br/>
 [[Supported Features]]<br/>
+[[Why GWTBootstrap3?]]
 
 <b>Setup</b><br/>
 [[Maven]]<br/>
