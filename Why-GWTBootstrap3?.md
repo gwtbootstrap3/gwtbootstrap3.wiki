@@ -1,4 +1,4 @@
-GWTBoostrap3 brings the entire framework of Bootstrap into your GWT Application. It allows you to create visually stunning web applications with the same syntax as you are used to.
+GwtBootstrap3 brings the entire framework of Bootstrap into your GWT Application. It allows you to create visually stunning web applications with the same syntax as you are used to.
 
 GwtBootstrap3's widgets are designed to mimic the HTML structure of Bootstrap UI
 elements as best as possible while not introducing another layer of abstraction.
