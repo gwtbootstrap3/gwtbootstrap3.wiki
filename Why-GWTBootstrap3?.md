@@ -1,5 +1,3 @@
-# Relationship between raw Bootstrap components and GWT widgets 
-
 GwtBootstrap's widgets are designed to mimick the HTML structure of Bootstrap UI
 elements as best as possible while not introducing another layer of abstraction.
 While this might result in a bit more typing it also offers greater flexibility
