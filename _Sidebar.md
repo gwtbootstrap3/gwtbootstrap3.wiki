@@ -2,3 +2,6 @@
 [[Home]]
 
 <b>Setup</b><br/>
+
+<b>Documentation</b><br/>
+[[View Documentation]]
