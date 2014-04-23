@@ -47,6 +47,8 @@ Inherit the GwtBootstrap3 module in your GWT module:
 </module>
 ```
 
+Make sure to add the `<inherits>` **before** your `<entry-point>` entry or else required dependencies will not be available in time.
+
 If you want to use the Bootstrap 2 "look-alike" theme inherit `GwtBootstrap3Theme`
 instead of `GwtBootstrap3`.
 
