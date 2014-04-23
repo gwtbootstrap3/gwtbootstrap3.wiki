@@ -49,11 +49,9 @@ Inherit the GwtBootstrap3 module in your GWT module:
 
 Make sure to add the `<inherits>` **before** your `<entry-point>` entry or else required dependencies will not be available in time.
 
-If you want to use the Bootstrap 2 "look-alike" theme inherit `GwtBootstrap3Theme`
-instead of `GwtBootstrap3`.
+If you want to use the Bootstrap 2 "look-alike" theme inherit `GwtBootstrap3Theme` instead of `GwtBootstrap3`.
 
-Make sure to not inherit GWT's default styles or any other styles because
-Bootstrap brings its own styles which are provided by the GwtBootstrap3 module.
+Don't inherit GWT's default styles or any other styles because Bootstrap brings its own styles which are provided by the GwtBootstrap3 module.
 
 Use the widgets in your UiBinder XML:
 
@@ -74,7 +72,4 @@ Use the widgets in your UiBinder XML:
 
 or create them in code if that's what you prefer.
 
-**Tip:** GwtBootstrap3's styles and widgets, especially the fluid grid system,
-work best when using the "classic" [panels](http://www.gwtproject.org/doc/latest/DevGuideUiPanels.html)
-throughout your application and **not** the absolute positioned layout panels
-introduced in GWT 2.0.
+**Tip:** GwtBootstrap3's styles and widgets, especially the fluid grid system, work best when using the "classic" [panels](http://www.gwtproject.org/doc/latest/DevGuideUiPanels.html) throughout your application and **not** the absolute positioned layout panels introduced in GWT 2.0.
