@@ -1,7 +1,7 @@
 <b>General</b><br/>
 [[Home]]<br/>
 [[Supported Features]]<br/>
-[[Why GWTBootstrap3?]]
+[[Why GWTBootstrap3?]]<br/>
 [[Help]]
 
 <b>Setup</b><br/>
