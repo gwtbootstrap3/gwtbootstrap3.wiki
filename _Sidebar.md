@@ -7,7 +7,8 @@
 <b>Setup</b><br/>
 [[Initial Setup]]<br/>
 [[Custom Theme]]<br/>
-[[IE8 Support]]
+[[IE8 Support]]<br/>
+[[0.7 -> 0.8+ Conversion]]
 
 <b>Documentation</b><br/>
 [[View Documentation]]
