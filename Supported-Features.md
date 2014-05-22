@@ -35,7 +35,7 @@ JavaScript, see Bootstrap's [documentation](http://getbootstrap.com/).
 | Thumbnails                          | Supported           | Yes        |
 | Alerts                              | Supported           | Yes        |
 | Progress bars                       | Supported           | Yes        |
-| Media object                        | Not supported       | No         |
+| Media object                        | Supported           | Yes        |
 | List group                          | Supported           | Yes        |
 | Panels                              | Supported           | Yes        |
 | Wells                               | Supported           | Yes        |
