@@ -11,7 +11,7 @@ Add the dependency to your Maven POM:
 
 or if you want to use the snapshot release:
 
-**NOTE** If you are using the 0.7-SNAPSHOT release and up, GWT 2.6+ will be required!!
+**NOTE** If you are using the 0.7-SNAPSHOT release and up, GWT 2.6+ is required.
 
 ```xml
 <dependency>
