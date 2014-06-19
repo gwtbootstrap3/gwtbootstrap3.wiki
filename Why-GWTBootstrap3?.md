@@ -1,4 +1,4 @@
-GwtBootstrap3 helps you build responsive applications that work across devices using the same languages and structure of Google's Web Toolkit. Write your application in Java with structured XML, with the convenience of reaching users on Desktops, Tablets and Mobile phones.
+GwtBootstrap3 helps you build responsive applications that work across devices using the same syntax of Google's Web Toolkit. Write your application in Java with structured XML, with the convenience of reaching users on Desktops, Tablets and Mobile phones.
 
 GwtBootstrap3's widgets are designed to mimic the HTML structure of Bootstrap UI
 elements as best as possible while not introducing another layer of abstraction.
