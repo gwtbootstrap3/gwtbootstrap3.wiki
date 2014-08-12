@@ -1,23 +1,23 @@
 Add the dependency to your Maven POM:
 
+**NOTE** As of version 0.7, GWT 2.6+ is required.
+
 ```xml
 <dependency>
     <groupId>org.gwtbootstrap3</groupId>
     <artifactId>gwtbootstrap3</artifactId>
-    <version>0.6</version>
+    <version>0.8</version>
     <scope>provided</scope>
 </dependency>
 ```
 
 or if you want to use the snapshot release:
 
-**NOTE** If you are using the 0.7-SNAPSHOT release and up, GWT 2.6+ is required.
-
 ```xml
 <dependency>
     <groupId>org.gwtbootstrap3</groupId>
     <artifactId>gwtbootstrap3</artifactId>
-    <version>0.7-SNAPSHOT</version>
+    <version>0.9-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
