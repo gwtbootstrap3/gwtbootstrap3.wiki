@@ -1,12 +1,12 @@
 Add the dependency to your Maven POM:
 
-**NOTE** As of version 0.7, GWT 2.6+ is required.
+**NOTE:** As of version 0.7, GWT 2.6+ is required.
 
 ```xml
 <dependency>
     <groupId>org.gwtbootstrap3</groupId>
     <artifactId>gwtbootstrap3</artifactId>
-    <version>0.8</version>
+    <version>0.8.1</version>
     <scope>provided</scope>
 </dependency>
 ```
