@@ -12,11 +12,11 @@ For example a button drop-down is implemented in UiBinder XML like:
 <b:ButtonGroup>
     <b:Button toggle="DROPDOWN">Test</b:Button>
     <b:DropDownMenu>
-        <b:ListItem>Item 1</b:ListItem>
-        <b:ListItem>Item 2</b:ListItem>
-        <b:ListItem>Item 3</b:ListItem>
+        <b:AnchorListItem>Item 1</b:AnchorListItem>
+        <b:AnchorListItem>Item 2</b:AnchorListItem>
+        <b:AnchorListItem>Item 3</b:AnchorListItem>
         <b:Divider/>
-        <b:ListItem>Item 4</b:ListItem>
+        <b:AnchorListItem>Item 4</b:AnchorListItem>
     </b:DropDownMenu>
 </b:ButtonGroup>
 ```
