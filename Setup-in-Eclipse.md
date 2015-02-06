@@ -1,4 +1,4 @@
-Make sure you have an [Eclipse](http://eclipse.org/) with m2e and the [GPE](https://developers.google.com/eclipse/docs/getting_started#installing) installed. For checkstyle integration make sure to install [m2e-code-quality](http://m2e-code-quality.github.io/m2e-code-quality/site/)
+Make sure you have an [Eclipse](http://eclipse.org/) with m2e and the [GPE](https://developers.google.com/eclipse/docs/getting_started#installing) installed. For checkstyle integration make sure to install [m2e-code-quality](http://m2e-code-quality.github.io/m2e-code-quality/site/).
 
 1. git clone gwtbootstrap3, gwtbootstrap3-extras and gwtbootstrap3-demo into a folder.
 2. You should probably rename gwtbootstrap3 to something like gwtbootstrap3-parent because otherwise there will be naming conflicts.
