@@ -11,7 +11,7 @@
 [[IE8 Support]]<br/>
 [[Sample Web App]]<br/>
 [[0.7 to 0.8+ Conversion]]<br/>
-[[Setup in Intellij IDEA]]
+[[Setup in Intellij IDEA]]  
 [[Setup in Eclipse]]
 
 <b>Documentation</b><br/>
