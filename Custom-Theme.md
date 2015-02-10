@@ -20,8 +20,13 @@ If you have any questions, please refer to the Google Group above.
     </public>
 
     <stylesheet src='css/theme.css'/>
-    <script src='js/theme.js'/>
 </module>
+```
+
+Then in your entry point, make sure to inject any custom theme JS that you may have with
+
+``` java
+ScriptInjector.fromString(CUSTOM_THEME_JS_RESOURCE.getText()).setWindow(ScriptInjector.TOP_WINDOW).inject();
 ```
 
 # Disabling default theme
