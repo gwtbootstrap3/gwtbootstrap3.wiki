@@ -59,6 +59,6 @@ JavaScript, see Bootstrap's [documentation](http://getbootstrap.com/).
 |---------------------------------------------------------------------------|---------------|------------|
 | [Bootbox](http://bootboxjs.com/)                                          | Supported     | Yes        |
 | [Slider](http://www.eyecon.ro/bootstrap-slider/)                          | Supported     | Yes        |
-| [DateTimePicker](http://www.malot.fr/bootstrap-datetimepicker/index.php)  | Supported     | Yes        |
-| [Summernote's WYSIWYG Editor](http://hackerwins.github.io/summernote)     | Supported     | Yes        |
-| [Bootstrap Select](https://github.com/silviomoreto/bootstrap-select)      | Supported     | Yes        |
+| [DateTimePicker](http://www.malot.fr/bootstrap-datetimepicker/)           | Supported     | Yes        |
+| [Summernote's WYSIWYG Editor](http://summernote.org/)                     | Supported     | Yes        |
+| [Bootstrap Select](http://silviomoreto.github.io/bootstrap-select/)       | Supported     | Yes        |
