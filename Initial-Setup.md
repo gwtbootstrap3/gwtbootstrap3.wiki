@@ -6,7 +6,7 @@ Add the dependency to your Maven POM:
 <dependency>
     <groupId>org.gwtbootstrap3</groupId>
     <artifactId>gwtbootstrap3</artifactId>
-    <version>0.8.1</version>
+    <version>0.9</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -17,7 +17,7 @@ or if you want to use the snapshot release:
 <dependency>
     <groupId>org.gwtbootstrap3</groupId>
     <artifactId>gwtbootstrap3</artifactId>
-    <version>0.9-SNAPSHOT</version>
+    <version>1.0-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
