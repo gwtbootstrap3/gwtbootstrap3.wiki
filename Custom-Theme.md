@@ -1,6 +1,6 @@
-If you want to use a Custom Bootstrap v3 Theme from websites like [wrapbootstrap](https://wrapbootstrap.com/) its super easy.
+If you want to use a Custom Bootstrap v3 Theme from websites like [wrapbootstrap](https://wrapbootstrap.com/), it's easy.
 
-* Inherit GWTBootstrap3 module like normal
+* Inherit GWTBootstrap3 module
 * Download the theme that you want (make sure that it is Bootstrap v3 compatible (** Will not work with Bootstrap v2.x.x themes **)
 * Put the CSS files and any needed JS files into the public folder or create a resources folder for these files
 * Link this file as "public" in your *.gwt.xml
