@@ -19,7 +19,7 @@ JavaScript, see Bootstrap's [documentation](http://getbootstrap.com/).
 
 | Feature                             | Status              | In Demo    |
 |-------------------------------------|---------------------|------------|
-| Icons (FontAwesome v4.0.3)          | Supported           | Yes        |
+| Icons (FontAwesome v4.4.0)          | Supported           | Yes        |
 | Dropdowns                           | Supported           | Yes        |
 | Button groups                       | Supported           | Yes        |
 | Button dropdowns                    | Supported           | Yes        |
@@ -57,11 +57,15 @@ JavaScript, see Bootstrap's [documentation](http://getbootstrap.com/).
 
 | Plugin                                                                    | Status        | In Demo    |
 |---------------------------------------------------------------------------|---------------|------------|
+| [Animate.css](http://daneden.github.io/animate.css/)                      | Supported     | Yes        |
 | [Bootbox](http://bootboxjs.com/)                                          | Supported     | Yes        |
-| [Slider](http://www.eyecon.ro/bootstrap-slider/)                          | Supported     | Yes        |
+| [DatePicker](http://eternicode.github.io/bootstrap-datepicker/)           | Supported     | Yes        |
 | [DateTimePicker](http://www.malot.fr/bootstrap-datetimepicker/)           | Supported     | Yes        |
-| [Summernote's WYSIWYG Editor](http://summernote.org/)                     | Supported     | Yes        |
-| [Growl](http://bootstrap-growl.remabledesigns.com/)                       | Supported     | Yes        |
+| [Full Calendar](http://fullcalendar.io/)                                  | Supported     | Yes        |
+| [Image Gallery](https://blueimp.github.io/Bootstrap-Image-Gallery/)       | Supported     | Yes        |
+| [Notify](http://bootstrap-notify.remabledesigns.com/)                     | Supported     | Yes        |
+| [Slider](http://www.eyecon.ro/bootstrap-slider/)                          | Supported     | Yes        |
 | [Bootstrap Select](http://silviomoreto.github.io/bootstrap-select/)       | Supported     | Yes        |
+| [Summernote's WYSIWYG Editor](http://summernote.org/)                     | Supported     | Yes        |
 | [Switch](http://www.bootstrap-switch.org/)                                | Supported     | Yes        |
 | [Twitter typeahead.js](http://twitter.github.io/typeahead.js/)            | Supported     | Yes        |
