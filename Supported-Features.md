@@ -64,8 +64,9 @@ JavaScript, see Bootstrap's [documentation](http://getbootstrap.com/).
 | [Full Calendar](http://fullcalendar.io/)                                  | Supported     | Yes        |
 | [Image Gallery](https://blueimp.github.io/Bootstrap-Image-Gallery/)       | Supported     | Yes        |
 | [Notify](http://bootstrap-notify.remabledesigns.com/)                     | Supported     | Yes        |
-| [Slider](http://www.eyecon.ro/bootstrap-slider/)                          | Supported     | Yes        |
+| [Slider](http://seiyria.com/bootstrap-slider/)                            | Supported     | Yes        |
 | [Bootstrap Select](http://silviomoreto.github.io/bootstrap-select/)       | Supported     | Yes        |
 | [Summernote's WYSIWYG Editor](http://summernote.org/)                     | Supported     | Yes        |
 | [Switch](http://www.bootstrap-switch.org/)                                | Supported     | Yes        |
+| [Tags Input](http://bootstrap-tagsinput.github.io/bootstrap-tagsinput/examples/) | Supported | Yes     |
 | [Twitter typeahead.js](http://twitter.github.io/typeahead.js/)            | Supported     | Yes        |
